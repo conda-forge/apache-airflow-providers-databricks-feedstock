@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-databricks
-  version: "7.25.0"
+  version: "7.26.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_databricks-${{ version }}.tar.gz
-  sha256: e3a5bc054d6f8bbc76ebb47dcd4fa03e0b5b3195c13dee04ec5d447b90c1125b
+  sha256: 07b4c870d11249901ab29094b3c5688b4b665d0919e38b5ab939077c3e6837da
 
 build:
   noarch: python
