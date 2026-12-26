@@ -1,6 +1,6 @@
 context:
   name: apache-airflow-providers-databricks
-  version: "7.26.0"
+  version: "7.27.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/apache_airflow_providers_databricks-${{ version }}.tar.gz
-  sha256: 07b4c870d11249901ab29094b3c5688b4b665d0919e38b5ab939077c3e6837da
+  sha256: 9734fa3b3a5394745ca141daf4a0b7364e3619bbc72e325bbed5275a70ce2fd8
 
 build:
   noarch: python
@@ -25,6 +25,8 @@ requirements:
     - apache-airflow >=2.11.0
     - apache-airflow-providers-common-compat >=1.23.0
     - apache-airflow-providers-common-sql >=1.32.0
+    # tightest of upstream's floors (python >=3.14)
+    - asgiref >=3.11.1
     - requests >=2.32.0,<3
     - tenacity >=8.3.0
     - databricks-sql-connector >=4.4.0
